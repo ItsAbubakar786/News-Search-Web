@@ -9,7 +9,9 @@ This project fetches real-time news articles using a News API and displays them 
 🔗 GitHub Repo: (https://github.com/ItsAbubakar786)
 
 ---
-
+## LIVE LINK 
+https://itsabubakar786.github.io/News-Search-Web
+---
 ## ✨ Features
 
 - 🔍 Search news by keyword
